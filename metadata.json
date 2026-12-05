@@ -1,0 +1,6 @@
+{
+  "name": "SonicPulse",
+  "description": "Music streaming and playback app with full song catalog, instant search, and personalized AI playlist recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
